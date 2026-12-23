@@ -1,0 +1,20 @@
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Compiled C files
+*.exe
+*.out
+*.o
+*.obj
+
+# Compiled C++ files
+*.class
+
+# Python cache (if needed later)
+__pycache__/
+*.pyc
